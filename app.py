@@ -26,7 +26,9 @@ menu = st.sidebar.radio(
         "❤️ Heart Prediction",
         "📊 About Project",
         "ℹ️ About Model"
-    ]
+    ],
+    key="main_navigation"
+)
 )
 
 st.sidebar.markdown("---")
