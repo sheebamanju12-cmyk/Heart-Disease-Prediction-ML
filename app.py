@@ -9,7 +9,14 @@ model = joblib.load("heart_disease_model.pkl")
 scaler = joblib.load("heart_disease_scaler.pkl")
 
 # Website Title
-st.set_page_config(
+st.set_page_config(st.caption("AI-POWERED HEALTH ANALYTICS")
+
+st.markdown("""
+### Welcome to HeartCare AI
+Your intelligent heart health prediction platform.
+
+---
+""")
     page_title="Heart Disease Prediction",
     page_icon="❤️",
     layout="wide"
@@ -44,7 +51,29 @@ h2, h3 {
     color: white;
 }
 </style>
-""", unsafe_allow_html=True)
+""", unsafe_allow_html=True)# Sidebar Navigation
+
+st.sidebar.image(
+    "https://cdn-icons-png.flaticon.com/512/822/822143.png",
+    width=80
+)
+
+st.sidebar.title("HeartCare AI")
+
+st.sidebar.markdown("---")
+
+menu = st.sidebar.radio(
+    "Navigation",
+    [
+        "🏠 Home",
+        "❤️ Heart Prediction",
+        "📊 About Project",
+        "ℹ️ About Model"
+    ]
+)
+
+st.sidebar.markdown("---")
+st.sidebar.caption("AI Healthcare Project | 2026")
 st.title("❤️ Heart Disease Prediction System")
 st.write("Machine Learning Based Prediction using Logistic Regression")
 
