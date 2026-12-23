@@ -57,7 +57,8 @@ h2, h3 {
     padding: 12px 25px;
     font-weight: bold;
 }
-
+</style>
+""", unsafe_allow_html=True)
 .stButton > button:hover {
     background-color: #05616B;
     color: white;
