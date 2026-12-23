@@ -14,7 +14,37 @@ st.set_page_config(
     page_icon="❤️",
     layout="wide"
 )
+# Professional UI Styling
+st.markdown("""
+<style>
+.stApp {
+    background-color: #F4F8FC;
+}
 
+h1 {
+    color: #123B63;
+    font-weight: 800;
+}
+
+h2, h3 {
+    color: #176B87;
+}
+
+.stButton > button {
+    background-color: #087E8B;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    padding: 12px 25px;
+    font-weight: bold;
+}
+
+.stButton > button:hover {
+    background-color: #05616B;
+    color: white;
+}
+</style>
+""", unsafe_allow_html=True)
 st.title("❤️ Heart Disease Prediction System")
 st.write("Machine Learning Based Prediction using Logistic Regression")
 
