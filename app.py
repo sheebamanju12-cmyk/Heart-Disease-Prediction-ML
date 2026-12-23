@@ -31,8 +31,10 @@ menu = st.sidebar.radio(
 )
 
 
+
 st.sidebar.markdown("---")
 st.sidebar.caption("AI Healthcare Project | 2026")
+
 # Professional UI Styling
 st.markdown("""
 <style>
@@ -57,17 +59,19 @@ h2, h3 {
     padding: 12px 25px;
     font-weight: bold;
 }
-</style>
-""", unsafe_allow_html=True)
+
 .stButton > button:hover {
     background-color: #05616B;
     color: white;
 }
 </style>
-""", unsafe_allow_html=True)# Sidebar Navigation
+""", unsafe_allow_html=True)
+
+# Sidebar Navigation
 
 st.sidebar.image(
     "https://cdn-icons-png.flaticon.com/512/822/822143.png",
+
     width=80
 )
 
