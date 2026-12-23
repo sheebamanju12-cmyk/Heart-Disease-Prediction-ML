@@ -8,19 +8,29 @@ import joblib
 model = joblib.load("heart_disease_model.pkl")
 scaler = joblib.load("heart_disease_scaler.pkl")
 
-# Website Title
-st.set_page_config(st.caption("AI-POWERED HEALTH ANALYTICS")
+# Sidebar Navigation
 
-st.markdown("""
-### Welcome to HeartCare AI
-Your intelligent heart health prediction platform.
-
----
-""")
-    page_title="Heart Disease Prediction",
-    page_icon="❤️",
-    layout="wide"
+st.sidebar.image(
+    "https://cdn-icons-png.flaticon.com/512/822/822143.png",
+    width=80
 )
+
+st.sidebar.title("HeartCare AI")
+
+st.sidebar.markdown("---")
+
+menu = st.sidebar.radio(
+    "Navigation",
+    [
+        "🏠 Home",
+        "❤️ Heart Prediction",
+        "📊 About Project",
+        "ℹ️ About Model"
+    ]
+)
+
+st.sidebar.markdown("---")
+st.sidebar.caption("AI Healthcare Project | 2026")
 # Professional UI Styling
 st.markdown("""
 <style>
