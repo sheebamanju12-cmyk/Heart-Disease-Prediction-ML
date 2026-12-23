@@ -29,7 +29,7 @@ menu = st.sidebar.radio(
     ],
     key="main_navigation"
 )
-)
+
 
 st.sidebar.markdown("---")
 st.sidebar.caption("AI Healthcare Project | 2026")
